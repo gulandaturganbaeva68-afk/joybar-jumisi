@@ -4,24 +4,31 @@
         <attribute name="name" value="san tabiw"/>
         <attribute name="authors" value="8Taq"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 03:19:17 "/>
+        <attribute name="saved" value="2026-12-18 03:33:39 "/>
         <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAyOjU3OjIyICI7MjMyMw=="/>
-        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjE5OjE3ICI7MTsyNDM0"/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjMzOjM5ICI7MjsyNDM3"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="jasirinSan, san" type="Integer" array="False" size=""/>
-            <assign variable="jasirinsan" expression="2"/>
+            <declare name="jasirin, san" type="Integer" array="False" size=""/>
+            <assign variable="jasirin" expression="78"/>
+            <output expression="&quot;sandi tap&quot;" newline="True"/>
             <input variable="san"/>
-            <if expression="jasirinsan ==san">
-                <then>
-                    <output expression="&quot;duris taptin&quot;" newline="True"/>
-                </then>
-                <else>
-                    <output expression="&quot;Taba almadin',jasirinsan:&quot;&amp;jasirinSan" newline="True"/>
-                </else>
-            </if>
+            <while expression="san !=jasirin">
+                <if expression="san&lt;=jasirin">
+                    <then>
+                        <output expression="&quot;ulkenirek san ayt&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;kishirek san ayt&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;sandi tap (1-100)&quot;" newline="True"/>
+                <input variable="san"/>
+            </while>
+            <output expression="&quot;taptin&quot;" newline="True"/>
+            <output expression="" newline="True"/>
         </body>
     </function>
 </flowgorithm>
